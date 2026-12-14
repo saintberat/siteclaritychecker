@@ -115,4 +115,4 @@ Site Clarity Checker features built-in **English** and **Turkish** interfaces wi
 
 MIT License. Contributions, suggestions, and issues are always welcome!
 
-<!-- sync-activity: 2026-12-14T19:03:44Z (a1b57260) -->
+<!-- sync-activity: 2026-12-14T19:04:14Z (eba2d236) -->
